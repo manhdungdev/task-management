@@ -4,37 +4,34 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.time.LocalDate;
-import java.util.Date;
 
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
-@Table(name = "PROJECT")
+@Table(name = "project")
 public class Project {
 
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
-  @Column(name = "ID")
+  @Column(name = "id")
   private Long id;
 
-  @Column(name = "NAME")
+  @Column(name = "name")
   private String name;
 
-  @Temporal(TemporalType.DATE)
-  @Column(name = "START_DATE")
+  @Column(name = "start_date")
   private LocalDate startDate;
 
-  @Temporal(TemporalType.DATE)
-  @Column(name = "END_DATE")
+  @Column(name = "end_date")
   private LocalDate endDate;
 
-  @Column(name = "DESCRIPTION")
+  @Column(name = "description")
   private String description;
 
-  @Column(name = "PM")
+  @Column(name = "pm")
   private String pm;
 
-  @Column(name = "STATUS")
+  @Column(name = "status")
   private String status;
 }

@@ -10,24 +10,24 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
-@Table(name = "EMPLOYEE")
+@Table(name = "employee")
 public class Employee {
 
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
-  @Column(name = "ID")
+  @Column(name = "id")
   private Long id;
 
-  @Column(name = "NAME")
+  @Column(name = "name")
   private String name;
 
-  @Column(name = "MAIL")
+  @Column(name = "mail")
   private String mail;
 
-  @Column(name = "AVATAR")
+  @Column(name = "avatar")
   private String avatar;
 
-  @Column(name = "STRENGTH")
+  @Column(name = "strength")
   @Convert(converter = JsonConverter.StrengthConverter.class)
   private List<Strength> strength;
 }

@@ -1,58 +1,54 @@
 package com.example.cms.entity;
 
-import com.example.cms.util.JsonConverter;
 import jakarta.persistence.*;
 import lombok.*;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.util.Date;
 
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
-@Table(name = "TASK")
+@Table(name = "task")
 public class Task {
 
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
-  @Column(name = "ID")
+  @Column(name = "id")
   private Long id;
 
-  @Column(name = "NAME")
+  @Column(name = "name")
   private String name;
 
-  @Column(name = "PROJECT_ID")
+  @Column(name = "project_id")
   private Long projectId;
 
-  @Column(name = "EMPLOYEE_ID")
+  @Column(name = "employee_id")
   private Long employeeId;
 
-  @Temporal(TemporalType.DATE)
-  @Column(name = "START_DATE")
+  @Column(name = "start_date")
   private LocalDate startDate;
 
-  @Temporal(TemporalType.DATE)
-  @Column(name = "DUE_DATE")
+  @Column(name = "due_date")
   private LocalDate dueDate;
 
-  @Column(name = "STATUS")
+  @Column(name = "status")
   private String status;
 
-  @Column(name = "DESCRIPTION")
+  @Column(name = "description")
   private String description;
 
-  @Column(name = "PRIORITY")
+  @Column(name = "priority")
   private String priority;
 
-  @Column(name = "REQUIRED_SKILLS")
-//  @Convert(converter = JsonConverter.SkillConverter.class)
+  @Column(name = "required_skills")
+  // @Convert(converter = JsonConverter.SkillConverter.class)
   private String requiredSkill;
 
-  @Column(name = "ESTIMATE_HOURS")
+  @Column(name = "estimate_hours")
   private Integer estimateHours;
 
-  @Column(name = "UPDATE_TIME")
+  @Column(name = "update_time")
   private LocalDateTime updateTime;
 }
