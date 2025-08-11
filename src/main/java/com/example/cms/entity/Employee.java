@@ -27,7 +27,7 @@ public class Employee {
   @Column(name = "AVATAR")
   private String avatar;
 
-  @Column(name = "STRENGTH", columnDefinition = "VARCHAR2(4000)")
+  @Column(name = "STRENGTH")
   @Convert(converter = JsonConverter.StrengthConverter.class)
   private List<Strength> strength;
 }
